@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact & Booking — Schedule Your Installation | Precision Tint</title>
+    <meta name="description" content="Schedule your precision installation appointment. Contact Precision Tint for window tinting, PPF, and ceramic coating services in Orange County.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav-main">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <a href="index.html" class="brand-link">Precision Tint</a>
+            </div>
+            <div class="nav-menu" id="navMenu">
+                <ul class="nav-links">
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="solutions.html" class="nav-link">Solutions</a></li>
+                    <li><a href="fleet.html" class="nav-link">Fleet</a></li>
+                    <li><a href="contact.html" class="nav-link active">Contact</a></li>
+                </ul>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header">
+        <div class="container">
+            <div class="page-header-content reveal">
+                <h1>Contact & Booking</h1>
+                <p class="page-subtitle">Schedule your precision installation or get in touch with our expert team</p>
+            </div>
+        </div>
+    </header>
+
+    <main role="main" class="main-content">
+        <div class="container">
+            <!-- Contact Information -->
+            <section class="contact-info reveal">
+                <h2>Get In Touch</h2>
+                <div class="contact-grid">
+                    <div class="contact-card">
+                        <h3>Professional Contact</h3>
+                        <p><strong>Email:</strong> <a href="mailto:hello@precisiontint.com">hello@precisiontint.com</a></p>
+                        <p><strong>Phone:</strong> (XXX) XXX-XXXX</p>
+                        <p>For quotes, scheduling, and technical questions</p>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <h3>Service Area</h3>
+                        <p><strong>Primary Service:</strong> Orange County, CA</p>
+                        <p>Mobile installation available for fleet accounts</p>
+                        <p>Clean room facility for premium installations</p>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <h3>Business Hours</h3>
+                        <p><strong>Monday - Friday:</strong> 8:00 AM - 6:00 PM</p>
+                        <p><strong>Saturday:</strong> 9:00 AM - 4:00 PM</p>
+                        <p><strong>Sunday:</strong> By appointment only</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Appointment Booking -->
+            <section class="booking-section reveal">
+                <div class="booking-container">
+                    <h2>Schedule Your Appointment</h2>
+                    <p>Use the form below to request an installation appointment. We'll confirm availability and provide detailed service information.</p>
+                    
+                    <form class="appointment-form" id="appointmentForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="bookingName">Full Name *</label>
+                                <input type="text" id="bookingName" name="bookingName" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="bookingEmail">Email Address *</label>
+                                <input type="email" id="bookingEmail" name="bookingEmail" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" id="phone" name="phone">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="vehicleType">Vehicle Make/Model *</label>
+                                <input type="text" id="vehicleType" name="vehicleType" placeholder="e.g., 2023 Tesla Model 3" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="preferredDate">Preferred Date *</label>
+                                <input type="date" id="preferredDate" name="preferredDate" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="preferredTime">Preferred Time *</label>
+                                <select id="preferredTime" name="preferredTime" required>
+                                    <option value="">Select time</option>
+                                    <option value="8:00 AM">8:00 AM</option>
+                                    <option value="9:00 AM">9:00 AM</option>
+                                    <option value="10:00 AM">10:00 AM</option>
+                                    <option value="11:00 AM">11:00 AM</option>
+                                    <option value="12:00 PM">12:00 PM</option>
+                                    <option value="1:00 PM">1:00 PM</option>
+                                    <option value="2:00 PM">2:00 PM</option>
+                                    <option value="3:00 PM">3:00 PM</option>
+                                    <option value="4:00 PM">4:00 PM</option>
+                                    <option value="5:00 PM">5:00 PM</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="serviceType">Services Interested In *</label>
+                            <div class="checkbox-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="serviceType" value="window-tinting" required>
+                                    <span class="checkmark"></span>
+                                    Window Tinting
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="serviceType" value="ppf">
+                                    <span class="checkmark"></span>
+                                    Paint Protection Film (PPF)
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="serviceType" value="ceramic-coating">
+                                    <span class="checkmark"></span>
+                                    Ceramic Coating
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="serviceType" value="detailing">
+                                    <span class="checkmark"></span>
+                                    Paint Correction/Detailing
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="serviceType" value="consultation">
+                                    <span class="checkmark"></span>
+                                    Consultation Only
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="bookingMessage">Additional Information</label>
+                            <textarea id="bookingMessage" name="bookingMessage" rows="4" placeholder="Specific requirements, questions, or concerns..."></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-large">Request Appointment</button>
+                    </form>
+                    
+                    <div class="booking-note">
+                        <p><strong>Note:</strong> This form submits via email for immediate processing. We'll contact you within 24 hours to confirm appointment availability and discuss service details.</p>
+                    </div>
+                    
+                    <div id="bookingStatus" class="form-status" style="display: none;"></div>
+                </div>
+            </section>
+
+            <!-- Service Area Map -->
+            <section class="service-area reveal">
+                <div class="area-content">
+                    <div class="area-text">
+                        <h2>Service Area Coverage</h2>
+                        <p>We proudly serve all of Orange County with professional automotive protection services. Our centrally located facility provides convenient access for customers throughout the region.</p>
+                        
+                        <h3>Coverage Areas Include:</h3>
+                        <ul class="area-list">
+                            <li>Anaheim & Surrounding Areas</li>
+                            <li>Irvine & Newport Beach</li>
+                            <li>Huntington Beach & Costa Mesa</li>
+                            <li>Fullerton & Placentia</li>
+                            <li>Orange & Villa Park</li>
+                            <li>Tustin & Santa Ana</li>
+                        </ul>
+                        
+                        <h3>On-Site Service Available</h3>
+                        <p>For fleet accounts and premium services, we offer on-site installation at your location. Mobile service includes the same quality standards and warranty coverage as our facility installations.</p>
+                    </div>
+                    
+                    <div class="area-visual">
+                        <!-- CSS-based map representation -->
+                        <div class="map-container">
+                            <div class="map-area">
+                                <div class="map-pin">
+                                    <div class="pin-icon"></div>
+                                    <span>Precision Tint</span>
+                                </div>
+                                <div class="coverage-circle"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Social & Additional Contact -->
+            <section class="additional-contact reveal">
+                <h2>Additional Ways to Connect</h2>
+                <div class="connect-options">
+                    <div class="connect-item">
+                        <h3>Social Media</h3>
+                        <p>Follow us for installation photos, tips, and industry updates</p>
+                        <div class="social-links">
+                            <span>Instagram: @precisiontint_oc</span>
+                            <span>Facebook: Precision Tint Orange County</span>
+                        </div>
+                    </div>
+                    
+                    <div class="connect-item">
+                        <h3>Emergency Support</h3>
+                        <p>For warranty issues or urgent assistance</p>
+                        <p>Email: <a href="mailto:hello@precisiontint.com">hello@precisiontint.com</a></p>
+                        <p>Response within 4 hours during business days</p>
+                    </div>
+                    
+                    <div class="connect-item">
+                        <h3>Facility Location</h3>
+                        <p>Clean room installation facility</p>
+                        <p>Professional waiting area with WiFi</p>
+                        <p>Address available upon appointment confirmation</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- FAQ Quick Reference -->
+            <section class="contact-faq reveal">
+                <h2>Quick Questions?</h2>
+                <div class="faq-items">
+                    <div class="faq-item">
+                        <h3>How long does installation take?</h3>
+                        <p>Window tinting: 2-4 hours. PPF: 4-8 hours depending on coverage. Ceramic coating: 1-2 days including cure time.</p>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <h3>Do you provide quotes over the phone?</h3>
+                        <p>We provide general pricing information by phone, but accurate quotes require vehicle inspection to ensure proper fit and materials.</p>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <h3>What's included in the warranty?</h3>
+                        <p>Lifetime installation warranty covers peeling, bubbling, and adhesion failure. Material warranties vary by product and manufacturer.</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Precision Tint</h3>
+                    <p>Premium window film, PPF, and ceramic coating installations in Orange County.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="solutions.html">Solutions</a></li>
+                        <li><a href="fleet.html">Fleet</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p>Email: <a href="mailto:hello@precisiontint.com">hello@precisiontint.com</a></p>
+                    <p>Phone: (XXX) XXX-XXXX</p>
+                    <p>Service Area: Orange County, CA</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Precision Tint. All rights reserved. Professional installation services.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
